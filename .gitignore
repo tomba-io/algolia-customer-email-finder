@@ -1,0 +1,7 @@
+tomba-algolia
+*.exe
+*.test
+*.out
+dist/
+.env
+.env.local

@@ -1,0 +1,102 @@
+[
+  {
+    "domain": "vercel.com",
+    "email": "em@vercel.com",
+    "full_name": "",
+    "position": "",
+    "department": "",
+    "type": "personal",
+    "score": 51,
+    "verification_status": ""
+  },
+  {
+    "domain": "vercel.com",
+    "email": "alex@vercel.com",
+    "full_name": "Alex Viana",
+    "position": "Technical Product Development  Software Engineering \u0026amp; Management",
+    "department": "engineering",
+    "type": "personal",
+    "score": 52,
+    "verification_status": ""
+  },
+  {
+    "domain": "vercel.com",
+    "email": "sean.mcdaniel@vercel.com",
+    "full_name": "Sean Mcdaniel",
+    "position": "Vercel Customer Advocate",
+    "department": "",
+    "type": "personal",
+    "score": 100,
+    "verification_status": "valid"
+  },
+  {
+    "domain": "vercel.com",
+    "email": "luke@vercel.com",
+    "full_name": "Luke Miller",
+    "position": "VP Sales EMEA / APAC",
+    "department": "sales",
+    "type": "personal",
+    "score": 100,
+    "verification_status": "valid"
+  },
+  {
+    "domain": "vercel.com",
+    "email": "matthew@vercel.com",
+    "full_name": "Matthew Sweeney",
+    "position": "",
+    "department": "",
+    "type": "personal",
+    "score": 100,
+    "verification_status": "valid"
+  },
+  {
+    "domain": "vercel.com",
+    "email": "statements@vercel.com",
+    "full_name": "",
+    "position": "",
+    "department": "",
+    "type": "generic",
+    "score": 51,
+    "verification_status": ""
+  },
+  {
+    "domain": "vercel.com",
+    "email": "k@vercel.com",
+    "full_name": "Kevin Gundy",
+    "position": "",
+    "department": "",
+    "type": "personal",
+    "score": 53,
+    "verification_status": ""
+  },
+  {
+    "domain": "vercel.com",
+    "email": "ivory.johnson@vercel.com",
+    "full_name": "Ivory Johnson",
+    "position": "Sr. HR Leader",
+    "department": "hr",
+    "type": "personal",
+    "score": 100,
+    "verification_status": "valid"
+  },
+  {
+    "domain": "vercel.com",
+    "email": "gary@vercel.com",
+    "full_name": "Gary Borton",
+    "position": "Engineering Manager",
+    "department": "engineering",
+    "type": "personal",
+    "score": 100,
+    "verification_status": "valid"
+  },
+  {
+    "domain": "vercel.com",
+    "email": "legal@vercel.com",
+    "full_name": "",
+    "position": "",
+    "department": "legal",
+    "type": "generic",
+    "score": 56,
+    "verification_status": ""
+  }
+]
